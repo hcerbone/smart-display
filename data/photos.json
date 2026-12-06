@@ -2,6 +2,13 @@
   "source": "Flickr public feed",
   "photos": [
     {
+      "title": "From an Afternoon Walk",
+      "author": "DRCPhoto",
+      "pageUrl": "https://www.flickr.com/photos/drcphotography/55693290739/",
+      "imageUrl": "https://live.staticflickr.com/65535/55693290739_6fbb5d28e9_b.jpg",
+      "fallbackUrl": "https://live.staticflickr.com/65535/55693290739_6fbb5d28e9_m.jpg"
+    },
+    {
       "title": "River Patrol: Miska and Otto",
       "author": "DRCPhoto",
       "pageUrl": "https://www.flickr.com/photos/drcphotography/55691473403/",
@@ -133,13 +140,6 @@
       "pageUrl": "https://www.flickr.com/photos/drcphotography/55601751886/",
       "imageUrl": "https://live.staticflickr.com/65535/55601751886_84ec14cf15_b.jpg",
       "fallbackUrl": "https://live.staticflickr.com/65535/55601751886_84ec14cf15_m.jpg"
-    },
-    {
-      "title": "Instant Otto",
-      "author": "DRCPhoto",
-      "pageUrl": "https://www.flickr.com/photos/drcphotography/55601751881/",
-      "imageUrl": "https://live.staticflickr.com/65535/55601751881_5a1a2ee79a_b.jpg",
-      "fallbackUrl": "https://live.staticflickr.com/65535/55601751881_5a1a2ee79a_m.jpg"
     }
   ]
 }
