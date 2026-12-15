@@ -2,6 +2,13 @@
   "source": "Flickr public feed",
   "photos": [
     {
+      "title": "Close Dogs Up Close",
+      "author": "DRCPhoto",
+      "pageUrl": "https://www.flickr.com/photos/drcphotography/55707068032/",
+      "imageUrl": "https://live.staticflickr.com/65535/55707068032_2c97fcee00_b.jpg",
+      "fallbackUrl": "https://live.staticflickr.com/65535/55707068032_2c97fcee00_m.jpg"
+    },
+    {
       "title": "Otto's World",
       "author": "DRCPhoto",
       "pageUrl": "https://www.flickr.com/photos/drcphotography/55695506324/",
@@ -133,13 +140,6 @@
       "pageUrl": "https://www.flickr.com/photos/drcphotography/55602831452/",
       "imageUrl": "https://live.staticflickr.com/65535/55602831452_468b199550_b.jpg",
       "fallbackUrl": "https://live.staticflickr.com/65535/55602831452_468b199550_m.jpg"
-    },
-    {
-      "title": "Muddy Creek",
-      "author": "DRCPhoto",
-      "pageUrl": "https://www.flickr.com/photos/drcphotography/55603975913/",
-      "imageUrl": "https://live.staticflickr.com/65535/55603975913_42955085fa_b.jpg",
-      "fallbackUrl": "https://live.staticflickr.com/65535/55603975913_42955085fa_m.jpg"
     }
   ]
 }
