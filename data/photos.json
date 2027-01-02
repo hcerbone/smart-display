@@ -2,6 +2,13 @@
   "source": "Flickr public feed",
   "photos": [
     {
+      "title": "Otto (Last Shot of 2026)",
+      "author": "DRCPhoto",
+      "pageUrl": "https://www.flickr.com/photos/drcphotography/55738918633/",
+      "imageUrl": "https://live.staticflickr.com/65535/55738918633_65c1ced6e9_b.jpg",
+      "fallbackUrl": "https://live.staticflickr.com/65535/55738918633_65c1ced6e9_m.jpg"
+    },
+    {
       "title": "Sycamore Grove",
       "author": "DRCPhoto",
       "pageUrl": "https://www.flickr.com/photos/drcphotography/55730544126/",
@@ -133,13 +140,6 @@
       "pageUrl": "https://www.flickr.com/photos/drcphotography/55607318364/",
       "imageUrl": "https://live.staticflickr.com/65535/55607318364_390da4020b_b.jpg",
       "fallbackUrl": "https://live.staticflickr.com/65535/55607318364_390da4020b_m.jpg"
-    },
-    {
-      "title": "Muddy Creek",
-      "author": "DRCPhoto",
-      "pageUrl": "https://www.flickr.com/photos/drcphotography/55607318359/",
-      "imageUrl": "https://live.staticflickr.com/65535/55607318359_142c3d11a5_b.jpg",
-      "fallbackUrl": "https://live.staticflickr.com/65535/55607318359_142c3d11a5_m.jpg"
     }
   ]
 }
